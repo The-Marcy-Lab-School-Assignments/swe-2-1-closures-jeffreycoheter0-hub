@@ -17,8 +17,7 @@ What are the core principles of encapsulation in object-oriented programming?
 
 ### Response 1
 
-Your response here...
-
+The core principle of encapsulation in object-oriented programming is using an object's data and building on top of it, instead of creating a separate method. 
 ---
 
 ## Question 2
@@ -39,8 +38,7 @@ First, define what a **closure** is in your own words and then explain how this 
 
 ### Response 2
 
-Your response here...
-
+A closure is when a function is referenceing a decalared 
 ---
 
 ## Question 3
